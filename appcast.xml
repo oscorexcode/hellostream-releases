@@ -5,6 +5,16 @@
         <link>https://oscorexcode.github.io/hellostream-releases/appcast.xml</link>
         <language>en</language>
         <item>
+            <title>Hello Stream 1.0 (301)</title>
+            <pubDate>Thu, 10 Dec 2026 18:32:12 -0600</pubDate>
+            <sparkle:version>301</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://oscorexcode.github.io/hellostream-releases/notes/1.0-301.en.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://oscorexcode.github.io/hellostream-releases/notes/1.0-301.es.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/oscorexcode/hellostream-releases/releases/download/v1.0-301/HelloStream-1.0-301.zip" type="application/octet-stream" sparkle:edSignature="RFoiFccikAcI8jE1a3QaqcenoxvA/iw6Khni9lgKE0gY639m+C518w9JAm6wrftg+NE84FIRqNC3dptXdjpMBg==" length="19901250"/>
+        </item>
+        <item>
             <title>Hello Stream 1.0 (295)</title>
             <pubDate>Wed, 02 Dec 2026 15:11:44 -0600</pubDate>
             <sparkle:version>295</sparkle:version>
